@@ -1,0 +1,42 @@
+{
+  "name": "Skipton Builders",
+  "legalName": "Naylor Homes Ltd",
+  "legal": "Skipton Builders is a trading name of Naylor Homes Ltd.",
+  "phone": "01756 532024",
+  "phoneHref": "tel:+441756532024",
+  "phoneIntl": "+441756532024",
+  "email": "info@buildersinskipton.com",
+  "address": { "street": "1 Duckett Street", "town": "Skipton", "region": "North Yorkshire", "postcode": "BD23 2EJ", "country": "GB" },
+  "url": "https://www.buildersinskipton.com",
+  "formAction": "https://formsubmit.co/info@buildersinskipton.com",
+  "towns": ["Skipton", "Barnoldswick", "Earby", "Colne", "Keighley", "Harrogate"],
+  "nav": [
+    { "label": "Home", "href": "/" },
+    { "label": "Areas", "mega": true, "children": [
+      { "label": "Skipton", "href": "/skipton", "children": [
+        { "label": "Joiners", "href": "/joinersinskipton" }, { "label": "Plumbers", "href": "/plumbersinskipton" },
+        { "label": "Plasterers", "href": "/plasterersinskipton" }, { "label": "Electricians", "href": "/electriciansinskipton" } ] },
+      { "label": "Barnoldswick", "href": "/barnoldswick", "children": [
+        { "label": "Joiners", "href": "/joinersinbarnoldswick" }, { "label": "Plumbers", "href": "/plumbersinbarnoldswick" },
+        { "label": "Plasterers", "href": "/plasterersinbarnoldswick" }, { "label": "Electricians", "href": "/electriciansinbarnoldswick" } ] },
+      { "label": "Earby", "href": "/earby", "children": [
+        { "label": "Joiners", "href": "/joinersinearby" }, { "label": "Plumbers", "href": "/plumbersinearby" },
+        { "label": "Plasterers", "href": "/plasterersinearby" }, { "label": "Electricians", "href": "/electriciansinearby" } ] },
+      { "label": "Colne", "href": "/colne", "children": [
+        { "label": "Joiners", "href": "/joinersincolne" }, { "label": "Plumbers", "href": "/plumbersincolne" },
+        { "label": "Plasterers", "href": "/plasterersincolne" }, { "label": "Electricians", "href": "/electriciansincolne" } ] },
+      { "label": "Keighley", "href": "/keighley" },
+      { "label": "Harrogate", "href": "/harrogate" }
+    ] },
+    { "label": "Services", "href": "/services", "children": [
+      { "label": "Damp Proofing", "href": "/dampproofing" }, { "label": "Kitchen Extensions", "href": "/kitchenextensions" },
+      { "label": "Loft Conversions", "href": "/loftconversionsinskipton" }, { "label": "Garage Conversions", "href": "/garageconversions" },
+      { "label": "Kitchen Fitters", "href": "/kitchenfitters" }, { "label": "Window Fitters", "href": "/windowfitters" },
+      { "label": "Flat Roof Repairs", "href": "/flatroofrepairs" } ] },
+    { "label": "Landlords", "href": "/landlord-services-letting-agents", "children": [
+      { "label": "Letting Agents Skipton", "href": "/letting-agents-skipton" }, { "label": "Naylor Homes Ltd", "href": "/naylor-homes-ltd" } ] },
+    { "label": "Blog", "href": "/blog" },
+    { "label": "Testimonials", "href": "/testimonials" },
+    { "label": "Contact", "href": "/contact-us" }
+  ]
+}

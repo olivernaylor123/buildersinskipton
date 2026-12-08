@@ -1,0 +1,1 @@
+{"name":"buildersinskipton","private":true,"scripts":{"build":"node scripts/build.js","build:preview":"node scripts/build.js --preview","serve":"node scripts/serve.js"}}

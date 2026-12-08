@@ -1,0 +1,282 @@
+{
+  "hero-home": {
+    "alt": "Two-storey brick house with an arched front door and a lawn under a blue sky",
+    "w": 1600,
+    "h": 1067,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "credit": "Unknown",
+    "source": "https://www.rawpixel.com/image/6042747/photo-image-public-domain-house-door",
+    "license": "CC0"
+  },
+  "house-exterior": {
+    "alt": "White country cottage with dormer windows, tiled roof and a front garden",
+    "w": 1600,
+    "h": 1067,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "credit": "Unknown",
+    "source": "https://www.rawpixel.com/image/6036449/photo-image-public-domain-green-house",
+    "license": "CC0"
+  },
+  "extension": {
+    "alt": "Person in a hard hat holding rolled plans in front of a house under construction",
+    "w": 1600,
+    "h": 1067,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "credit": "Michal Jarmoluk",
+    "source": "https://stocksnap.io/photo/construction-builder-A5Q1BUP3OF",
+    "license": "CC0"
+  },
+  "brickwork": {
+    "alt": "Close view of a new red brick wall with light mortar joints",
+    "w": 1600,
+    "h": 1067,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "credit": "Mike Moloney",
+    "source": "https://stocksnap.io/photo/brick-wall-LNMPQC9GXD",
+    "license": "CC0"
+  },
+  "kitchen": {
+    "alt": "Bright modern white fitted kitchen with wooden worktop and grey tiled floor",
+    "w": 1600,
+    "h": 1067,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "credit": "Unknown",
+    "source": "https://www.rawpixel.com/image/5922237/photo-image-public-domain-house-kitchen",
+    "license": "CC0"
+  },
+  "bathroom": {
+    "alt": "Small white bathroom with a roof window, toilet and wash basin under a sloping ceiling",
+    "w": 1600,
+    "h": 1067,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "credit": "Unknown",
+    "source": "https://www.rawpixel.com/image/6041201/photo-image-public-domain-wood-space",
+    "license": "CC0"
+  },
+  "joinery": {
+    "alt": "Hand plane and curled wood shavings on a timber workbench",
+    "w": 1600,
+    "h": 1067,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "credit": "fireskystudios.com",
+    "source": "https://stocksnap.io/photo/woodworking-shavings-1DMG58KRJ8",
+    "license": "CC0"
+  },
+  "plumbing": {
+    "alt": "Exposed shower pipework and valve against white tiles",
+    "w": 1600,
+    "h": 1067,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "credit": "Unknown",
+    "source": "https://www.rawpixel.com/image/3305350/free-photo-image-plumbing-faucet-brick",
+    "license": "CC0"
+  },
+  "plastering": {
+    "alt": "Smooth rendered wall in white and cream with a plaque and a palm leaf",
+    "w": 1600,
+    "h": 1067,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "credit": "Antonio Sejas",
+    "source": "https://wordpress.org/photos/photo/4676868144/",
+    "license": "CC0"
+  },
+  "electrics": {
+    "alt": "Electrician in blue overalls and hard hat working at an electrical distribution cabinet",
+    "w": 1600,
+    "h": 1067,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "credit": "Michal Jarmoluk",
+    "source": "https://stocksnap.io/photo/electrician-electricity-3A5FXM89OG",
+    "license": "CC0"
+  },
+  "loft": {
+    "alt": "Bright attic bedroom with sloped ceiling and roof windows",
+    "w": 1600,
+    "h": 1067,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "credit": "Unknown",
+    "source": "https://www.rawpixel.com/image/5949301/free-public-domain-cc0-photo",
+    "license": "CC0"
+  },
+  "garage": {
+    "alt": "Modern house front with a large grey roller garage door",
+    "w": 1600,
+    "h": 1067,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "credit": "Matt Bango",
+    "source": "https://stocksnap.io/photo/garage-door-LDIQYG4ODN",
+    "license": "CC0"
+  },
+  "windows": {
+    "alt": "White-framed multi-pane window with plants on the sill",
+    "w": 1600,
+    "h": 1067,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "credit": "Nathan Fertig",
+    "source": "https://stocksnap.io/photo/white-window-LMUGL3LQ7X",
+    "license": "CC0"
+  },
+  "flat-roof": {
+    "alt": "Roofer's leather tool belt and hammer resting on a roof surface",
+    "w": 1600,
+    "h": 1067,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "credit": "Unknown",
+    "source": "https://www.rawpixel.com/image/5942657/free-public-domain-cc0-photo",
+    "license": "CC0"
+  },
+  "damp": {
+    "alt": "Flaking, peeling paint and damp staining on a wall surface",
+    "w": 1600,
+    "h": 1067,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "credit": "Unknown",
+    "source": "https://www.rawpixel.com/image/5958952/free-public-domain-cc0-photo",
+    "license": "CC0"
+  },
+  "decorating": {
+    "alt": "Paint roller, brushes and masking tape laid out on dust sheets",
+    "w": 1600,
+    "h": 1067,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "credit": "Unknown",
+    "source": "https://www.rawpixel.com/image/5904917/photo-image-background-design-tape",
+    "license": "CC0"
+  },
+  "tools": {
+    "alt": "Builder wearing a tool belt with a hammer at a building site",
+    "w": 1600,
+    "h": 1067,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "credit": "Unknown",
+    "source": "https://www.rawpixel.com/image/5924887/photo-image-public-domain-person-construction",
+    "license": "CC0"
+  },
+  "plans": {
+    "alt": "Pencil architectural design sketch lines on drawing paper",
+    "w": 1600,
+    "h": 1067,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "credit": "Karol Dach",
+    "source": "https://stocksnap.io/photo/architectural-design-2XJ1VEE57Q",
+    "license": "CC0"
+  },
+  "lettings": {
+    "alt": "House key in a front door lock",
+    "w": 1600,
+    "h": 1067,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "credit": "WDnet Studio",
+    "source": "https://stocksnap.io/photo/keys-door-Z1TKDI29FZ",
+    "license": "CC0"
+  },
+  "terrace-street": {
+    "alt": "Tree-lined street of brick terraced houses at sunset",
+    "w": 1600,
+    "h": 1067,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "credit": "Unknown",
+    "source": "https://www.rawpixel.com/image/3301349/free-photo-image-car-city-road-asphalt",
+    "license": "CC0"
+  }
+}
