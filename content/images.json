@@ -1,17 +1,15 @@
 {
   "hero-home": {
-    "alt": "Two-storey brick house with an arched front door and a lawn under a blue sky",
-    "w": 1600,
-    "h": 1067,
+    "alt": "Aerial view of Skipton Castle and the town of Skipton, North Yorkshire",
+    "w": 1000,
+    "h": 667,
     "widths": [
       480,
       800,
-      1200,
-      1600
+      1000
     ],
-    "credit": "Unknown",
-    "source": "https://www.rawpixel.com/image/6042747/photo-image-public-domain-house-door",
-    "license": "CC0"
+    "credit": "Supplied by Skipton Builders",
+    "source": ""
   },
   "house-exterior": {
     "alt": "White country cottage with dormer windows, tiled roof and a front garden",
@@ -278,5 +276,17 @@
     "credit": "Unknown",
     "source": "https://www.rawpixel.com/image/3301349/free-photo-image-car-city-road-asphalt",
     "license": "CC0"
+  },
+  "plastering-room": {
+    "alt": "Newly plastered room with timber ceiling beams and floorboards",
+    "w": 800,
+    "h": 600,
+    "widths": [
+      480,
+      640,
+      800
+    ],
+    "credit": "Supplied by Skipton Builders",
+    "source": ""
   }
 }

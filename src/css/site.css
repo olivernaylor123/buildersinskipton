@@ -81,7 +81,7 @@ h1,h2,h3{font-family:var(--font);font-weight:780;letter-spacing:-.02em;line-heig
 /* hero */
 .hero{position:relative;isolation:isolate;display:flex;align-items:center;min-height:340px;background:var(--navy-deep);color:#fff;overflow:hidden}
 .hero>picture>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
-.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(15,36,68,.94) 0%,rgba(15,36,68,.82) 50%,rgba(15,36,68,.6) 100%)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(15,36,68,.86) 0%,rgba(15,36,68,.62) 45%,rgba(15,36,68,.22) 100%)}
 .hero-in{width:100%;max-width:1180px;margin:0 auto;padding:clamp(2rem,5vw,3.5rem) var(--pad)}
 .hero h1{color:#fff;font-size:clamp(2rem,1.3rem + 2.8vw,3.5rem);line-height:1.08;margin:0 0 1rem;max-width:20ch}
 .hero .lead{font-size:clamp(1.05rem,1rem + .4vw,1.25rem);max-width:58ch;color:#e8eef7;margin:0 0 1.5rem}

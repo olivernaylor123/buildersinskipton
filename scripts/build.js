@@ -206,6 +206,7 @@ function main() {
         const info = secInfo(inner);
         let key = null, n = -1;
         if (info.prose) { n = st.prose++; if (n % 2 === 0 && st.imgs < 4) key = pickKey(info.h2, st); }
+        if (key && ctx.swap && ctx.swap[key]) key = ctx.swap[key];
         if (key) {
           st.used.add(key); st.imgs++;
           if (!ctx.images[key] && !warnedKeys.has(key)) { warnedKeys.add(key); warn(`side image "${key}" is not in images.json (placeholder used)`); }
@@ -346,7 +347,7 @@ ${T.footer(sx, year)}
   };
   for (const p of pages) {
     fixHero(p);
-    const ctx = { site, images, gallery: galleryData, testimonials, warn, cur: p.src, quoteHref: '', heroKey: p.hero, type: p.type };
+    const ctx = { site, images, gallery: galleryData, testimonials, warn, cur: p.src, quoteHref: '', heroKey: p.hero, type: p.type, swap: Object.fromEntries(String(p.images || '').split(',').map(s => s.split('=').map(x => x.trim())).filter(x => x.length === 2 && x[0] && x[1])) };
     const tokens = tokenize(p.src, p.body);
     const hasForm = p.type === 'home' || tokens.some(k => k.t === 'sc' && k.name === 'form');
     ctx.quoteHref = hasForm ? '#quote' : '/contact-us#quote';

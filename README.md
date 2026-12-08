@@ -59,6 +59,7 @@ Every content file starts with front matter: lines of `key: value` between two `
 | `type` | yes | `home`, `hub`, `trade`, `service`, or `page` |
 | `town` | hub and trade pages | `Skipton`, `Barnoldswick`, `Earby`, `Colne`, `Keighley`, `Harrogate` |
 | `trade` | trade pages | `Joiners`, `Plumbers`, `Plasterers`, `Electricians` |
+| `images` | no | swap side images on this page, e.g. `plastering=plastering-room` |
 | `noindex` | no | `true` for thank-you and 404 |
 
 ### Page body
