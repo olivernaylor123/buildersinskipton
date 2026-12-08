@@ -83,6 +83,7 @@ Shortcodes: each goes on its own line, outside any `<section>`. The build replac
 | `{{services}}` | Cards linking to the 7 service pages |
 | `{{areas}}` | Cards linking to the 6 town pages |
 | `{{image: key | Alt text here}}` | A responsive image from `images.json` |
+| `{{blog}}` | The 3 newest blog posts with a link to /blog |
 | `{{gallery}}` | The "recent work" photo gallery (real project photos) |
 | `{{reviews-badge}}` | Trustpilot 5-star image linking to `/testimonials` |
 
