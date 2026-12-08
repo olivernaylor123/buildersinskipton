@@ -35,7 +35,7 @@ h1,h2,h3{font-family:var(--font);font-weight:780;letter-spacing:-.02em;line-heig
 .hdr{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
 .hdr-in{position:relative;display:flex;align-items:center;gap:.75rem;height:var(--hh);max-width:1180px;margin:0 auto;padding:0 var(--pad)}
 .logo-link{display:flex;align-items:center;margin-right:auto;flex:0 1 auto;min-width:0}
-.logo{height:40px;width:auto;max-width:100%;display:block}
+.logo{height:44px;width:auto;max-width:100%;display:block}
 @media(max-width:479px){.logo{height:32px}.hdr-in{gap:.5rem}}
 @media(max-width:399px){.logo{height:28px}.menu-btn{padding:0 .6rem;gap:.3rem}}
 .hq,.nav-wrap,.hphone{display:none}
@@ -56,12 +56,12 @@ h1,h2,h3{font-family:var(--font);font-weight:780;letter-spacing:-.02em;line-heig
 .mbtns{display:grid;gap:.75rem;margin-top:1.5rem}
 @media(min-width:1024px){
 .hphone-m,.menu-btn,.mpanel{display:none!important}
-.nav-wrap{display:block;margin:0 auto 0 .75rem}
+.nav-wrap{display:block;align-self:stretch;margin:0 auto 0 .75rem}
 .hq{display:inline-flex}
 .hphone{display:inline-flex;align-items:center;gap:.4rem;font-weight:700;color:var(--navy);text-decoration:none;white-space:nowrap}
 .hphone span:not(.vh){display:none}
 .hphone .ic{width:1.5em;height:1.5em}
-.nav{display:flex;align-items:center;gap:0;margin:0;padding:0;list-style:none}
+.nav{display:flex;align-items:stretch;gap:0;margin:0;padding:0;list-style:none;height:var(--hh)}
 .nav>li{position:relative;display:flex;align-items:center}
 .nl{display:inline-flex;align-items:center;gap:.25rem;padding:.6rem .55rem;font:600 .95rem var(--font);color:var(--navy);text-decoration:none;background:none;border:0;cursor:pointer;border-radius:var(--r2);white-space:nowrap}
 .nl:hover{color:var(--blue);background:var(--bg-soft)}
@@ -259,7 +259,7 @@ h1,h2,h3{font-family:var(--font);font-weight:780;letter-spacing:-.02em;line-heig
 .ftr a{color:#cfd9e8;text-decoration:none;display:inline-block;padding:.25rem 0}
 .ftr a:hover{color:#fff;text-decoration:underline}
 .ftr p{margin:.75rem 0}
-.flogo{height:40px}
+.flogo{height:48px}
 .smallcaps{font-variant:small-caps;letter-spacing:.06em;color:#fff;font-size:.95rem;margin:.5rem 0 1rem!important}
 .ftr .clist{margin-top:1rem}
 .ftr .clist .ic{color:var(--accent)}

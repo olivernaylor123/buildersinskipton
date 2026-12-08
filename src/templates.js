@@ -34,9 +34,11 @@ function sprite() {
 const ic = (n, c) => `<svg class="${c || 'ic'}" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-${n}"/></svg>`;
 
 function logo(white, cls) {
-  const mark = white ? '#ffffff' : '#2c5c9a';
-  const t1 = white ? '#ffffff' : '#17335c';
-  return `<svg class="${cls || 'logo'}" viewBox="0 0 250 40" width="250" height="40" role="img" aria-label="Skipton Builders"><title>Skipton Builders</title><g fill="none" stroke="${mark}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 34L18 16L27 26"/><path d="M14 34L32 6L50 34"/><path d="M37 26L46 16L62 34"/><path d="M38 15.5V8H43V23.3"/></g><text x="74" y="27.5" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="22" letter-spacing="-0.01em" textLength="174" lengthAdjust="spacingAndGlyphs"><tspan fill="${t1}">Skipton </tspan><tspan fill="${mark}">Builders</tspan></text></svg>`;
+  const mark = (bg, roof, stroke, ground) => `<rect width="48" height="48" rx="11" fill="${bg}"/><g fill="${roof}" stroke="${stroke}" stroke-width="2.2" stroke-linejoin="round"><path d="M5.5 37V28.2L12 21.4L18.5 28.2V37Z"/><path d="M29.5 37V28.2L36 21.4L42.5 28.2V37Z"/><path d="M26.8 15.6V8.2H32.2V21.8Z"/><path d="M14.5 37V23.4L24 12.2L33.5 23.4V37Z"/></g><g fill="${stroke}"><rect x="21.6" y="28.4" width="4.8" height="8.6" rx=".6"/><rect x="10.4" y="29.6" width="3.2" height="3.2"/><rect x="34.4" y="29.6" width="3.2" height="3.2"/></g><path d="M7 39.5H41" stroke="${ground}" stroke-width="3" stroke-linecap="round"/>`;
+  const word = (c1, c2) => `<text x="58" y="24" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="24" font-weight="800" letter-spacing="-0.02em" fill="${c1}">Skipton</text><text x="59" y="41" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.3em" fill="${c2}">BUILDERS</text>`;
+  const m = white ? mark('#2c5c9a', '#ffffff', '#2c5c9a', '#f2a51c') : mark('#17335c', '#ffffff', '#17335c', '#f2a51c');
+  const w = white ? word('#ffffff', '#f2a51c') : word('#17335c', '#2c5c9a');
+  return `<svg class="${cls || 'logo'}" viewBox="0 0 160 48" width="160" height="48" role="img" aria-label="Skipton Builders"><title>Skipton Builders</title>${m}${w}</svg>`;
 }
 
 // ---------- header / footer ----------
