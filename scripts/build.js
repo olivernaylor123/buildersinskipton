@@ -229,7 +229,7 @@ function main() {
         if (!o.merged) next();
         html = n === 'trades' ? T.trades(ctx, k.arg, o) : n === 'services' ? T.services(ctx, o) : T.areas(ctx, o);
       }
-      else if (n === 'blog') { const a = st.counter % 2 === 1; next(); const latest = posts.slice().sort((x, y) => y.date.localeCompare(x.date)).slice(0, 3); html = T.band(T.h2('Latest from our blog') + `<div class="pcards">${latest.map(postCard).join('')}</div><p class="more"><a class="btn btn-out" href="/blog">Read all blog posts</a></p>`, { alt: a }); }
+      else if (n === 'blog') { const a = st.counter % 2 === 1; next(); const latest = posts.slice().sort((x, y) => y.date.localeCompare(x.date)).slice(0, 3); html = T.band(T.h2('Latest from our blog') + `<div class="pcards">${latest.map(postCard).join('')}</div><p class="more"><a class="btn btn-n" href="/blog">Read all blog posts</a></p>`, { alt: a }); }
       else if (n === 'gallery') { const a = st.counter % 2 === 1; html = T.gallery(ctx, { alt: a }); if (html) next(); }
       else if (n === 'image') {
         const [key, ...alt] = k.arg.split('|');
