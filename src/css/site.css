@@ -284,3 +284,4 @@ h1,h2,h3{font-family:var(--font);font-weight:780;letter-spacing:-.02em;line-heig
 .credits img{flex:none;width:96px;height:auto;border-radius:4px}
 .credits p{margin:0}
 .credits .cr-meta{font-size:.9rem;color:var(--muted);margin-top:.2rem}
+.form-err{color:#b42318;font-weight:600;margin:.75rem 0 0}

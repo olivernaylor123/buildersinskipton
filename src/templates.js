@@ -163,16 +163,17 @@ function form(ctx) {
   return `<section class="band alt form-sec" id="quote"><div class="wrap form-grid">
 <div class="form-info"><h2 class="h2">Get your free, no-obligation quote</h2><p>Tell us about your project. We aim to respond within 24 hours.</p>
 <ul class="clist big"><li>${ic('phone')}<a href="${s.phoneHref}">${esc(s.phone)}</a></li><li>${ic('mail')}<a href="mailto:${s.email}">${esc(s.email)}</a></li><li>${ic('pin')}<span>${esc(a.street)}, ${esc(a.town)} ${esc(a.postcode)}</span></li></ul></div>
-<form class="form-card" method="post" action="${esc(s.formAction)}">
+<form class="form-card" method="post" action="${esc(s.formAction)}" data-next="/thank-you">
 <p class="form-title">Get your free quote</p>
-<input type="hidden" name="_subject" value="New enquiry from buildersinskipton.com"><input type="hidden" name="_next" value="https://www.buildersinskipton.com/thank-you"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_template" value="table">
-<div class="hp" aria-hidden="true"><input type="text" name="_honey" tabindex="-1" autocomplete="off"></div>
+<input type="hidden" name="access_key" value="ab7bd4a6-be83-4de5-873c-1bd9b904abc0"><input type="hidden" name="subject" value="New enquiry from buildersinskipton.com"><input type="hidden" name="from_name" value="Skipton Builders website"><input type="hidden" name="redirect" value="https://www.buildersinskipton.com/thank-you">
+<div class="hp" aria-hidden="true"><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></div>
 <div class="fld"><label for="f-name">Name *</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
 <div class="fld"><label for="f-email">Email *</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
 <div class="fld"><label for="f-phone">Phone *</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required></div>
 <div class="fld"><label for="f-pc">Post Code *</label><input id="f-pc" name="postcode" type="text" autocomplete="postal-code" required></div>
 <div class="fld"><label for="f-msg">Message *</label><textarea id="f-msg" name="message" rows="4" required></textarea></div>
 <button class="btn btn-a btn-full" type="submit">Send enquiry</button>
+<p class="form-err" role="alert" hidden>Sorry, your enquiry was not sent. Please try again or call us on 01756 532024.</p>
 <p class="small">We use your details only to reply to your enquiry.</p></form></div></section>`;
 }
 

@@ -14,4 +14,6 @@ if(f){f.hidden=false;var cards=d.querySelectorAll('.pcard');
 f.addEventListener('click',function(e){var t=e.target.closest('[data-filter]');if(!t)return;
 f.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===t);});
 cards.forEach(function(c){c.hidden=!!t.dataset.filter&&c.dataset.category!==t.dataset.filter;});});}
+d.querySelectorAll("form[data-next]").forEach(function(q){q.addEventListener("submit",function(e){if(!window.fetch)return;e.preventDefault();var b=q.querySelector("[type=submit]"),m=q.querySelector(".form-err");b.disabled=true;
+fetch(q.action,{method:"POST",headers:{Accept:"application/json"},body:new FormData(q)}).then(function(r){return r.json();}).then(function(r){if(!r.success)throw 0;location.href=q.dataset.next;}).catch(function(){b.disabled=false;if(m)m.hidden=false;});});});
 })();

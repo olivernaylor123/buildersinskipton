@@ -8,7 +8,7 @@
   "email": "info@buildersinskipton.com",
   "address": { "street": "1 Duckett Street", "town": "Skipton", "region": "North Yorkshire", "postcode": "BD23 2EJ", "country": "GB" },
   "url": "https://www.buildersinskipton.com",
-  "formAction": "https://formsubmit.co/info@buildersinskipton.com",
+  "formAction": "https://api.web3forms.com/submit",
   "towns": ["Skipton", "Barnoldswick", "Earby", "Colne", "Keighley", "Harrogate"],
   "nav": [
     { "label": "Home", "href": "/" },
