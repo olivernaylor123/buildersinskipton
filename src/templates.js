@@ -86,7 +86,6 @@ function footer(site, year) {
   const svc = nav('Services');
   const services = [`<li><a href="${svc.href}">All services</a></li>`].concat(svc.children.map(link)).join('');
   const more = [
-    ['Landlord Services', '/landlord-services-letting-agents'], ['Letting Agents Skipton', '/letting-agents-skipton'],
     ['Naylor Homes Ltd', '/naylor-homes-ltd'], ['Blog', '/blog'], ['Testimonials', '/testimonials'], ['Contact Us', '/contact-us']
   ].map(([l, h]) => `<li><a href="${h}">${l}</a></li>`).join('');
   const a = site.address;

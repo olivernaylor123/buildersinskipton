@@ -33,8 +33,6 @@
       { "label": "Loft Conversions", "href": "/loftconversionsinskipton" }, { "label": "Garage Conversions", "href": "/garageconversions" },
       { "label": "Kitchen Fitters", "href": "/kitchenfitters" }, { "label": "Window Fitters", "href": "/windowfitters" },
       { "label": "Flat Roof Repairs", "href": "/flatroofrepairs" } ] },
-    { "label": "Landlords", "href": "/landlord-services-letting-agents", "children": [
-      { "label": "Letting Agents Skipton", "href": "/letting-agents-skipton" }, { "label": "Naylor Homes Ltd", "href": "/naylor-homes-ltd" } ] },
     { "label": "Blog", "href": "/blog" },
     { "label": "Testimonials", "href": "/testimonials" },
     { "label": "Contact", "href": "/contact-us" }
